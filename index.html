@@ -1,0 +1,163 @@
+<!DOCTYPE html>
+<html lang="ko"><head><meta charset="utf-8"><meta name="robots" content="noindex"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>음악 교사 채용공고</title>
+<meta name="description" content="서울교육일자리포털의 음악 교과 기간제 교원과 시간강사 채용공고를 모아 보는 표. 학교, 직무, 소재지, 거리, 지원 마감일, 합격자 발표일을 확인하고 지원 완료나 지원 안 함을 표시해 탭으로 나눠 본다. 주홍색 바탕에 마감일별 공고 수를 오선지 음표로 보여주는, 공연장 프로그램북 같은 화면. 음악 교사 구인 목록, 지원 현황 관리표, job board tracker.">
+<link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/pretendard@1.3.9/dist/web/variable/pretendardvariable-dynamic-subset.css">
+<style>
+:root{color-scheme:light dark;--bg:light-dark(#fff,#130d0c);--ink:light-dark(#120d0c,#f7f1ef);--sub:light-dark(#645b59,#b8adaa);--line:light-dark(#d9d2d0,#3b3230);--soft:light-dark(#fdeeea,#2a1512);--red:light-dark(#c9210c,#ff7a63);--field:#ff4b2e;--on:#120d0c}
+:root[data-theme=light]{color-scheme:light}:root[data-theme=dark]{color-scheme:dark}
+*{box-sizing:border-box;min-width:0}
+body{margin:0;background:var(--bg);color:var(--ink);font:16px/1.5 "Pretendard Variable",Pretendard,"Apple SD Gothic Neo","Malgun Gothic",sans-serif;font-variant-numeric:tabular-nums;overflow-x:clip;word-break:keep-all;overflow-wrap:anywhere}
+.in{max-width:1240px;margin:auto;padding-inline:max(4vw,16px)}
+button,select,input{font:inherit;color:inherit}
+:focus-visible{outline:3px solid currentColor;outline-offset:2px}
+header{background:var(--field);color:var(--on)}
+.top{display:flex;flex-wrap:wrap;justify-content:space-between;gap:16px 40px;padding-block:clamp(24px,4vw,44px) 0}
+h1{margin:0;font-size:clamp(44px,7vw,80px);line-height:1;font-weight:800;letter-spacing:-.045em}
+header p{margin:0;font-size:15px;font-weight:500}
+#next b{display:block;font-size:22px;line-height:1.25;font-weight:750;letter-spacing:-.02em}
+#sum{margin-top:12px}
+.score{overflow-x:auto;margin-top:clamp(18px,3vw,34px);scrollbar-width:none}
+#score{display:flex;position:relative;min-width:max-content;padding-bottom:14px}
+#score button{flex:1 0 58px;border:0;background:none;padding:0;cursor:pointer;color:inherit;display:grid;grid-template-rows:148px auto;justify-items:center}
+#score .st{width:100%;height:148px;display:flex;flex-direction:column-reverse;flex-wrap:wrap;align-content:center;gap:4px 7px;padding-bottom:7px;background:repeating-linear-gradient(0deg,transparent 0 13px,rgb(18 13 12/.62) 13px 14px,transparent 14px 28px) 0 100%/100% 140px no-repeat}
+#score i{width:20px;height:14px;border-radius:50%;background:var(--on);rotate:-18deg;margin-bottom:10px;flex:none}
+#score i.d{background:var(--field);border:3px solid var(--on)}
+#score span{font-size:15px;font-weight:600;padding:8px 8px 6px;white-space:nowrap}
+#score [aria-pressed=true] span{background:var(--on);color:#fff}
+@media(min-width:861px){h1 br{display:none}}
+.how{padding-bottom:18px;font-size:14px!important}
+.bar{display:flex;flex-wrap:wrap;gap:10px 18px;padding-block:22px 10px;align-items:center}
+.tabs{display:flex;gap:22px;margin-right:auto}
+.tabs button{border:0;background:none;padding:0;min-height:44px;font-size:20px;font-weight:700;letter-spacing:-.02em;color:var(--sub);cursor:pointer;white-space:nowrap}
+.tabs sup{font-size:13px;font-weight:600;margin-left:3px;vertical-align:super;line-height:0}
+.tabs [aria-pressed=true]{color:var(--ink);box-shadow:inset 0 -4px var(--field)}
+select,input{height:44px;border:0;border-bottom:1px solid var(--ink);border-radius:0;background:var(--bg);padding:0 4px;font-weight:500}
+input{flex:0 1 190px}input::placeholder{color:var(--sub)}
+table{width:100%;border-collapse:collapse}
+th{text-align:start;font-size:14px;font-weight:600;color:var(--sub);border-bottom:3px solid var(--ink);padding:0 20px 0 0;white-space:nowrap;height:44px}
+th button{border:0;background:none;padding:0;min-height:44px;font-weight:600;cursor:pointer}
+td{padding:20px 20px 22px 0;border-bottom:1px solid var(--line);vertical-align:top}
+th:last-child,td:last-child{padding-right:0;text-align:end}
+td small{display:block;color:var(--sub);font-size:14px;line-height:1.45;margin-top:5px}
+td a{color:inherit;font-weight:750;font-size:23px;line-height:1.2;letter-spacing:-.03em;text-decoration:none}td a span{display:inline-block;font-size:14px;font-weight:600;letter-spacing:0;color:var(--red);margin-left:8px;white-space:nowrap;text-decoration:underline;text-underline-offset:3px}td a:hover{text-decoration:underline;text-decoration-color:var(--field);text-decoration-thickness:3px;text-underline-offset:4px}
+.k,.pl{font-weight:600;white-space:nowrap;line-height:28px;display:block}
+.k::before{content:"";display:inline-block;width:13px;height:9px;border-radius:50%;rotate:-18deg;border:2px solid currentColor;margin-right:7px;vertical-align:1px}.k.h::before{background:currentColor}
+td b{display:block;font-size:28px;line-height:1;font-weight:750;letter-spacing:-.035em;white-space:nowrap}td b em{font:600 14px/1 "Pretendard Variable",Pretendard,sans-serif;letter-spacing:0;margin-left:5px}
+.hot{color:var(--red)!important;font-weight:700}
+.go{min-height:44px;width:116px;border:2px solid var(--ink);background:none;border-radius:0;font-weight:700;cursor:pointer;white-space:nowrap;padding:0}
+.act{display:inline-grid;gap:6px}.go.skip{border-color:var(--line);color:var(--sub);font-weight:600;min-height:44px}.go.skip:hover,.go.skip[aria-pressed=true]{background:none;border-color:var(--ink);color:var(--ink)}
+@media(min-width:1000px){.act{display:inline-flex}.act .go{width:auto;padding:0 11px}td,th{padding-right:16px}}
+.go:hover{background:var(--ink);color:var(--bg)}
+.go[aria-pressed=true]{background:var(--field);border-color:var(--field);color:var(--on)}.go:disabled{opacity:.5}
+tr.done td{background:var(--soft)}tr.done td:first-child{box-shadow:-14px 0 var(--soft)}tr.done td:last-child{box-shadow:14px 0 var(--soft)}
+#msg{padding:64px 0;font-size:20px;font-weight:600;color:var(--sub);text-align:center}#msg:empty{display:none}
+footer{background:var(--field);color:var(--on);font-size:14px;margin-top:56px}footer .in{padding-block:26px 34px}footer p{margin:0;max-width:74ch}footer .mv{margin-top:12px}#move{border:0;background:none;padding:0;min-height:44px;font-weight:700;text-decoration:underline;text-underline-offset:3px;cursor:pointer}#link{width:100%;background:none;border-color:currentColor}#link[hidden]{display:none}
+#toast{position:fixed;inset:auto 16px 20px;margin:auto;width:fit-content;max-width:calc(100% - 32px);background:var(--ink);color:var(--bg);padding:6px 8px 6px 18px;display:flex;gap:12px;align-items:center}#toast[hidden]{display:none}
+#toast button{flex:none;white-space:nowrap;border:0;background:none;min-height:44px;padding:0 10px;font-weight:700;text-decoration:underline;cursor:pointer}
+@media(max-width:860px){.stack thead{display:none}.stack,.stack tbody{display:block}.stack tr{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:14px 16px;padding:22px 0;border-bottom:1px solid var(--line)}.stack td{display:block;border:0;padding:0;text-align:start!important;box-shadow:none!important}.stack td:first-child,.stack td:last-child{grid-column:1/-1}.stack td[data-l]::before{content:attr(data-l);display:block;color:var(--sub);font-size:14px;margin-bottom:3px}.act{display:grid;grid-template-columns:1fr 1fr}.go{width:100%}.go.skip{border-color:var(--line)}tr.done{background:var(--soft);margin-inline:-16px;padding-inline:16px!important}tr.done td{background:none}.tabs{width:100%;gap:18px}select{flex:1 1 28%}input{flex:1 1 100%;font-size:16px}}
+@media(max-width:430px){.tabs{gap:0;justify-content:space-between}.tabs button{font-size:16px}.tabs sup{margin-left:1px}td b{font-size:25px}}
+</style></head><body>
+<header><div class="in"><div class="top"><div><h1>음악 교사 <br>채용공고</h1><p id="sum">공고를 불러오는 중입니다.</p></div><p id="next"></p></div>
+<div class="score"><div id="score" role="group" aria-label="마감일별 공고"></div></div><p class="how" id="how"></p></div></header>
+<main class="in">
+<div class="bar"><div class="tabs" id="tabs"></div>
+<select id="kind" aria-label="직무"><option value="">직무 전체</option><option>기간제</option><option>시간강사</option></select>
+<select id="gu" aria-label="자치구"><option value="">구 전체</option></select>
+<select id="sort" aria-label="정렬"><option value="km">가까운 순</option><option value="deadline">마감 빠른 순</option><option value="finalResult">발표 빠른 순</option></select>
+<input id="q" type="search" placeholder="학교, 동 이름 검색" aria-label="검색"></div>
+<table class="stack"><thead><tr><th>학교</th><th>직무</th><th><button id="s-km">소재지</button></th><th><button id="s-deadline">지원 마감</button></th><th><button id="s-finalResult">합격자 발표</button></th><th>지원 여부</th></tr></thead><tbody id="rows"></tbody></table>
+<div id="msg" role="status"></div>
+</main>
+<footer><div class="in"><p>출처: <a href="https://work.sen.go.kr/work/search/recInfo/BD_selectSrchRecInfo.do" style="color:inherit">서울교육일자리포털</a>. 발표일은 공고문에서 찾은 날짜라 학교 사정에 따라 바뀔 수 있습니다. 거리는 마포구 현석동에서 학교가 있는 동까지, 동 중심끼리 잰 직선거리입니다. 지원 전에 원문을 확인하세요.</p><p class="mv">지원 완료와 지원 안 함 표시는 지금 쓰는 브라우저에만 저장되고 다른 사람에게는 보이지 않습니다. <button id="move">다른 기기로 표시 옮기기</button> <input id="link" aria-label="옮기기 링크" readonly hidden></p></div></footer>
+<div id="toast" role="status" hidden><span></span><button id="undo">되돌리기</button></div>
+<script>{
+const $=i=>document.getElementById(i),esc=s=>String(s??'').replace(/[&<>"']/g,c=>'&#'+c.charCodeAt()+';');
+let items=[],marks={},applied={},skipped={},updated='',db=null,ready=false,readyA=false,err='',tab='open',sort='km',timer,last,day1='',busy=new Set;
+const pad=n=>String(n).padStart(2,'0'),now=()=>{const d=new Date(Date.now()+9*36e5);return d.toISOString().slice(0,16).replace('T',' ')};
+const day=s=>Date.UTC(+s.slice(0,4),s.slice(5,7)-1,+s.slice(8,10))/864e5;
+const left=s=>day(s)-day(now());
+const fmt=s=>{const w='일월화수목금토'[new Date(day(s)*864e5).getUTCDay()];return `${+s.slice(5,7)}월 ${+s.slice(8,10)}일 (${w})${s.length>10?' '+s.slice(11):''}`};
+const big=s=>`<b>${+s.slice(5,7)}.${+s.slice(8,10)}<em>${'일월화수목금토'[new Date(day(s)*864e5).getUTCDay()]}${s.length>10?' '+esc(s.slice(11)):''}</em></b>`;
+const open=x=>!x.deadline||(x.deadline.length>10?x.deadline>=now():x.deadline>=now().slice(0,10));
+const all=()=>{const m=new Map(items.map(x=>[x.id,x]));for(const[id,a]of Object.entries(marks))if(!m.has(id)&&a.item)m.set(id,a.item);return[...m.values()]};
+const H={km:'소재지',deadline:'지원 마감',finalResult:'합격자 발표'};
+const T={open:['진행 중',x=>open(x)&&!skipped[x.id]],todo:['미지원',x=>open(x)&&!marks[x.id]],done:['지원 완료',x=>!!applied[x.id]],skip:['미지원 예정',x=>!!skipped[x.id]]};
+const setMarks=()=>{applied={};skipped={};for(const[id,m]of Object.entries(marks))(m.status==='skip'?skipped:applied)[id]=m};
+function draw(){
+ const A=all();
+ $('tabs').innerHTML=Object.entries(T).map(([k,[n,f]])=>`<button data-t="${k}" aria-pressed="${k===tab}">${n}${ready?`<sup>${A.filter(f).length}</sup>`:''}</button>`).join('');
+ drawScore(A);
+ const gus=[...new Set(A.map(x=>x.gu).filter(Boolean))].sort(),g=$('gu').value;
+ if($('gu').options.length!==gus.length+1){$('gu').innerHTML='<option value="">구 전체</option>'+gus.map(x=>`<option>${esc(x)}</option>`).join('');$('gu').value=gus.includes(g)?g:''}
+ const kd=$('kind').value,gu=$('gu').value,q=$('q').value.trim();
+ const R=A.filter(T[tab][1]).filter(x=>(!day1||(x.deadline||'').startsWith(day1))&&(!kd||(x.kind||[]).includes(kd))&&(!gu||x.gu===gu)&&(!q||[x.school,x.gu,x.dong,x.title].join(' ').includes(q)))
+  .sort((a,b)=>(sort==='km'?(a.km??999)-(b.km??999):(a[sort]||'9').localeCompare(b[sort]||'9'))||(a.deadline||'9').localeCompare(b.deadline||'9'));
+ $('sort').value=sort;for(const[s,n]of Object.entries(H))$('s-'+s).textContent=n+(s===sort?' ↑':'');
+ $('rows').innerHTML=R.map(x=>{const d=!!applied[x.id],n=x.deadline?left(x.deadline):null,o=open(x);
+  return `<tr class="${d?'done':''}"><td><a href="${/^https:\/\/work\.sen\.go\.kr\//.test(x.url)?esc(x.url):'#'}" target="_blank" rel="noopener">${esc(x.school)}<span>공고 보기 ↗</span></a><small>${esc(x.title)}</small></td>
+<td data-l="직무">${(x.kind||[]).map(k=>`<span class="k ${k==='시간강사'?'h':''}">${esc(k)}</span>`).join('')||'원문 확인'}</td>
+<td data-l="소재지"><span class="pl">${esc(x.gu)||'원문 확인'}${x.dong?' '+esc(x.dong):''}</span>${x.km!=null?`<small>약 ${esc(x.km)}km</small>`:''}</td>
+<td data-l="지원 마감">${x.deadline?`${big(x.deadline)}<small class="${o&&n<=2?'hot':''}">${!o?'마감됨':n===0?'오늘 마감':n+'일 남음'}</small>`:'원문 확인'}</td>
+<td data-l="합격자 발표">${x.finalResult?big(x.finalResult):x.docResult?'':'<small>공고문에 날짜 없음</small>'}${x.docResult?`<small>서류 발표 ${esc(fmt(x.docResult))}</small>`:''}${x.note?`<small>${esc(x.note)}</small>`:''}</td>
+<td><div class="act">${[['done','✓ 지원 완료','완료하기',d],['skip','지원 안 함 취소','지원 안 함',!!skipped[x.id]]].map(([s,on,off,v])=>`<button class="go ${s}" id="${s}-${esc(x.id)}" data-a="${esc(x.id)}" data-s="${s}" aria-pressed="${v}" ${!db||!readyA||busy.has(x.id)?'disabled':''}>${v?on:off}</button>`).join('')}</div></td></tr>`}).join('');
+ $('msg').textContent=err||(!ready?'공고를 불러오는 중입니다.':R.length?'':A.length?(tab==='skip'&&!kd&&!gu&&!q&&!day1?'미지원 예정으로 옮긴 공고가 없습니다. 지원하지 않을 공고에서 지원 안 함을 누르면 여기로 옮겨집니다.':tab==='done'&&!kd&&!gu&&!q&&!day1?'아직 지원 완료로 표시한 공고가 없습니다. 지원한 공고의 버튼을 누르면 여기에 모입니다.':'조건에 맞는 공고가 없습니다.'):'현재 진행 중인 음악 공고가 없습니다.');
+ if(ready){$('sum').textContent=`서울 기간제·시간강사${updated?`, ${fmt(updated)} 업데이트`:''}`;
+  const N=A.filter(T.todo[1]).filter(x=>x.deadline).sort((a,b)=>a.deadline.localeCompare(b.deadline))[0];
+  $('next').innerHTML=N&&readyA?`다음 마감<b>${esc(N.school)}</b>${esc(fmt(N.deadline))}`:''}
+}
+function drawScore(A){
+ const m={};for(const x of A)if(x.deadline&&T.open[1](x))(m[x.deadline.slice(0,10)]??=[]).push(x);
+ if(day1&&!m[day1])day1='';
+ const f=document.activeElement?.dataset?.d;
+ $('score').innerHTML=Object.keys(m).sort().map(d=>`<button style="flex-basis:${Math.max(58,Math.ceil(m[d].length/5)*27+14)}px" data-d="${esc(d)}" aria-pressed="${d===day1}" aria-label="${esc(fmt(d))} 마감 ${m[d].length}건"><div class="st">${m[d].sort((a,b)=>!!applied[b.id]-!!applied[a.id]).map(x=>`<i class="${applied[x.id]?'d':''}"></i>`).join('')}</div><span>${+d.slice(5,7)}.${+d.slice(8,10)}</span></button>`).join('');
+ if(f)$('score').querySelector(`[data-d="${f}"]`)?.focus({preventScroll:true});
+ $('how').textContent=!ready||!Object.keys(m).length?'':day1?`${fmt(day1)} 마감 공고만 보는 중입니다. 날짜를 다시 누르면 전체가 보입니다.`:'음표 하나가 그날 마감하는 공고 하나이고, 지원한 곳은 빈 음표로 바뀝니다. 날짜를 누르면 그날 공고만 보입니다.'
+}
+async function mark(id,next,snap){
+ if(busy.has(id)||!db)return;const x=all().find(x=>x.id===id)||snap,prev=marks[id]?(marks[id].status==='skip'?'skip':'done'):'';if(!x)return;
+ busy.add(id);draw();
+ try{const r=db.doc('applied/'+id);
+  if(!next){await r.delete();delete marks[id]}else{const v={at:new Date().toISOString(),status:next,item:x};await r.set(v);marks[id]=v}
+  setMarks();
+  toast(next==='done'?`${x.school}, 지원 완료로 표시했습니다.`:next==='skip'?`${x.school}, 미지원 예정으로 옮겼습니다.`:`${x.school}, 표시를 취소했습니다.`,{id,prev,x})
+ }catch(e){toast('저장하지 못했습니다. 잠시 후 다시 눌러 주세요.',null)}
+ busy.delete(id);draw();$((next||'done')+'-'+id)?.focus({preventScroll:true})
+}
+function toast(t,u){last=u;const e=$('toast');e.firstElementChild.textContent=t;$('undo').hidden=!u;e.hidden=false;clearTimeout(timer);timer=setTimeout(()=>e.hidden=true,6000)}
+$('undo').onclick=()=>{$('toast').hidden=true;last&&mark(last.id,last.prev,last.x)};
+$('score').onclick=e=>{const b=e.target.closest('[data-d]');if(b){day1=day1===b.dataset.d?'':b.dataset.d;draw()}};
+$('tabs').onclick=e=>{const b=e.target.closest('[data-t]');if(b){tab=b.dataset.t;save();draw()}};
+$('rows').onclick=e=>{const b=e.target.closest('[data-a]');b&&mark(b.dataset.a,b.getAttribute('aria-pressed')==='true'?'':b.dataset.s)};
+for(const i of['kind','gu','q'])$(i).addEventListener('input',()=>{save();draw()});
+$('sort').onchange=e=>{sort=e.target.value;save();draw()};
+for(const s in H)$('s-'+s).onclick=()=>{sort=s;save();draw()};
+const save=()=>{try{localStorage.setItem('view2',JSON.stringify({tab,sort,kind:$('kind').value}))}catch{}};
+try{const v=JSON.parse(localStorage.getItem('view2')||'{}');if(T[v.tab])tab=v.tab;if(H[v.sort])sort=v.sort;$('kind').value=v.kind||''}catch{}
+draw();setInterval(draw,6e5);
+/* 공고는 같은 폴더의 board.json에서, 지원 표시는 방문자의 브라우저(localStorage)에만 저장한다 */
+const KEY='marks1';
+const read=()=>{try{return JSON.parse(localStorage.getItem(KEY)||'{}')||{}}catch{return{}}};
+const put=f=>{const m=read();f(m);localStorage.setItem(KEY,JSON.stringify(m))};
+db={doc:p=>{const id=p.split('/')[1];return{set:async v=>put(m=>{m[id]=v}),delete:async()=>put(m=>{delete m[id]})}}};
+const sync=()=>{marks=read();setMarks();draw()};
+addEventListener('storage',e=>{if(e.key===KEY)sync()});
+async function load(){
+ try{const r=await fetch('board.json?t='+Math.floor(Date.now()/3e5),{cache:'no-cache'});if(!r.ok)throw 0;const d=await r.json();items=d.items||[];updated=d.updated||'';ready=true;err=''}
+ catch{if(!ready)err='공고를 불러오지 못했습니다. 잠시 후 새로고침해 주세요.'}
+ takeLink();draw()
+}
+/* 기록 옮기기: 주소의 # 뒤에 표시를 담는다. # 뒤는 서버로 전송되지 않는다 */
+function takeLink(){
+ const m=/^#r=([ds]\d+(?:\.[ds]\d+)*)$/.exec(location.hash);if(!m||!ready)return;
+ let n=0;try{put(M=>{for(const t of m[1].split('.')){const id=t.slice(1),x=items.find(x=>x.id===id);if(x&&!M[id]){M[id]={at:new Date().toISOString(),status:t[0]==='s'?'skip':'done',item:x};n++}}});toast(`지원 표시 ${n}건을 이 기기에 추가했습니다.`,null)}catch{toast('이 브라우저에는 기록을 저장할 수 없습니다.',null)}
+ history.replaceState(null,'',location.pathname);marks=read();setMarks()
+}
+$('move').onclick=async()=>{
+ const t=Object.entries(marks).filter(([id])=>items.some(x=>x.id===id)).map(([id,m])=>(m.status==='skip'?'s':'d')+id);
+ if(!t.length)return toast('옮길 지원 표시가 아직 없습니다.',null);
+ const u=location.origin+location.pathname+'#r='+t.join('.');
+ try{await navigator.clipboard.writeText(u);toast('링크를 복사했습니다. 다른 기기에서 열면 표시가 추가됩니다.',null)}catch{$('link').hidden=false;$('link').value=u;$('link').select()}
+};
+readyA=true;sync();load();setInterval(load,36e5);addEventListener('hashchange',()=>{takeLink();draw()});
+}</script></body></html>
