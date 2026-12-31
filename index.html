@@ -1,7 +1,7 @@
 <!DOCTYPE html>
 <html lang="ko"><head><meta charset="utf-8"><meta name="robots" content="noindex"><meta name="viewport" content="width=device-width,initial-scale=1">
 <title>음악 교사 채용공고</title>
-<meta name="description" content="서울교육일자리포털의 음악 교과 기간제 교원과 시간강사 채용공고를 모아 보는 표. 학교, 직무, 소재지, 거리, 지원 마감일, 합격자 발표일을 확인하고 지원 완료나 지원 안 함을 표시해 탭으로 나눠 본다. 주홍색 바탕에 마감일별 공고 수를 오선지 음표로 보여주는, 공연장 프로그램북 같은 화면. 음악 교사 구인 목록, 지원 현황 관리표, job board tracker.">
+<meta name="description" content="서울교육일자리포털의 음악 교과 기간제 교원과 시간강사 채용공고를 모아 보는 표. 학교, 직무, 소재지, 거리, 지원 마감일, 합격자 발표일을 확인하고 지원 완료나 지원 안 함을 표시해 탭으로 나눠 본다. 밝은 하늘색 화면 위쪽에 지원 마감과 합격자 발표 타임라인이 있고, 가장 가까운 마감은 산호색으로 강조한다. 음악 교사 구인 목록, 지원 현황 관리표, job board tracker.">
 <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/pretendard@1.3.9/dist/web/variable/pretendardvariable-dynamic-subset.css">
 <style>
 :root{color-scheme:light dark;--bg:light-dark(#fff,#130d0c);--ink:light-dark(#120d0c,#f7f1ef);--sub:light-dark(#645b59,#b8adaa);--line:light-dark(#d9d2d0,#3b3230);--soft:light-dark(#fdeeea,#2a1512);--red:light-dark(#c9210c,#ff7a63);--field:#ff4b2e;--on:#120d0c}
@@ -52,14 +52,106 @@ td b{display:block;font-size:28px;line-height:1;font-weight:750;letter-spacing:-
 .go[aria-pressed=true]{background:var(--field);border-color:var(--field);color:var(--on)}.go:disabled{opacity:.5}
 tr.done td{background:var(--soft)}tr.done td:first-child{box-shadow:-14px 0 var(--soft)}tr.done td:last-child{box-shadow:14px 0 var(--soft)}
 #msg{padding:64px 0;font-size:20px;font-weight:600;color:var(--sub);text-align:center}#msg:empty{display:none}
-footer{background:var(--field);color:var(--on);font-size:14px;margin-top:56px}footer .in{padding-block:26px 34px}footer p{margin:0;max-width:74ch}footer .mv{margin-top:12px}#move{border:0;background:none;padding:0;min-height:44px;font-weight:700;text-decoration:underline;text-underline-offset:3px;cursor:pointer}#link{width:100%;background:none;border-color:currentColor}#link[hidden]{display:none}
+footer{background:var(--field);color:var(--on);font-size:14px;margin-top:56px}footer .in{padding-block:26px 34px}footer p{margin:0;max-width:74ch}
 #toast{position:fixed;inset:auto 16px 20px;margin:auto;width:fit-content;max-width:calc(100% - 32px);background:var(--ink);color:var(--bg);padding:6px 8px 6px 18px;display:flex;gap:12px;align-items:center}#toast[hidden]{display:none}
 #toast button{flex:none;white-space:nowrap;border:0;background:none;min-height:44px;padding:0 10px;font-weight:700;text-decoration:underline;cursor:pointer}
 @media(max-width:860px){.stack thead{display:none}.stack,.stack tbody{display:block}.stack tr{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:14px 16px;padding:22px 0;border-bottom:1px solid var(--line)}.stack td{display:block;border:0;padding:0;text-align:start!important;box-shadow:none!important}.stack td:first-child,.stack td:last-child{grid-column:1/-1}.stack td[data-l]::before{content:attr(data-l);display:block;color:var(--sub);font-size:14px;margin-bottom:3px}.act{display:grid;grid-template-columns:1fr 1fr}.go{width:100%}.go.skip{border-color:var(--line)}tr.done{background:var(--soft);margin-inline:-16px;padding-inline:16px!important}tr.done td{background:none}.tabs{width:100%;gap:18px}select{flex:1 1 28%}input{flex:1 1 100%;font-size:16px}}
 @media(max-width:430px){.tabs{gap:0;justify-content:space-between}.tabs button{font-size:16px}.tabs sup{margin-left:1px}td b{font-size:25px}}
+
+/* Refined editorial redesign: visual styles only; original data and behavior retained */
+:root{color-scheme:light;--bg:#f7f8fc;--ink:#17243a;--sub:#69778e;--line:#e1e7f0;--soft:#eaf5ef;--red:#d45058;--field:#e7edf9;--on:#17243a}
+:root[data-theme=dark]{color-scheme:dark;--bg:#111a29;--ink:#f0f5ff;--sub:#a8b5c9;--line:#344257;--soft:#193b34;--red:#ff8790;--field:#243750;--on:#f0f5ff}
+body{line-height:1.6;letter-spacing:-.015em}
+.in{max-width:1320px;padding-inline:clamp(18px,4vw,56px)}
+header{background:linear-gradient(120deg,#eaf2ff 0%,#f3f0ff 54%,#e5f5f0 100%);color:#18283d;position:relative;overflow:hidden}
+header:before{content:'♫';position:absolute;right:4%;top:-115px;font:400 420px/1 Georgia,serif;color:#718ab4;opacity:.075;pointer-events:none}
+.top{position:relative;padding-block:55px 0;align-items:end}
+h1{font-size:clamp(43px,6vw,75px);line-height:1.12;letter-spacing:-.055em;font-weight:800}
+header p{color:#55657c}#sum{margin-top:18px;font-size:15px}#next{padding:16px 22px;border:1px solid #cbd7e7;background:#ffffff9c;border-radius:18px;box-shadow:0 8px 28px #51688710}#next:empty{display:none}#next b{font-size:19px}
+.score{margin-top:42px;padding:10px 0}.score #score{padding-bottom:18px}#score button{border-radius:12px;transition:background .2s,transform .2s}#score button:hover{background:#ffffff8c;transform:translateY(-3px)}#score .st{background:repeating-linear-gradient(0deg,transparent 0 13px,#8c9db9 13px 14px,transparent 14px 28px) 0 100%/100% 140px no-repeat}#score i{background:#425f89}#score i.d{background:#edf2ff;border-color:#425f89}#score [aria-pressed=true] span{background:#315b91;color:white;border-radius:8px}#score span{font-size:14px}
+.how{position:relative;color:#596b85;padding-bottom:25px}
+main.in{padding-top:20px}.bar{background:var(--bg);gap:14px;padding:24px 0 20px;align-items:center}.tabs{gap:8px;flex-wrap:wrap}.tabs button{font-size:16px;font-weight:700;padding:10px 15px;border-radius:12px;min-height:46px;box-shadow:none!important}.tabs [aria-pressed=true]{background:#315b91;color:white}.tabs sup{font-size:12px}
+select,input{height:46px;background:var(--bg);border:1px solid var(--line);border-radius:12px;padding:0 14px;box-shadow:0 3px 12px #14284405}input{flex-basis:210px}select:focus,input:focus{border-color:#6c94c9;outline:2px solid #94b9ec55}
+table{border-collapse:separate;border-spacing:0 9px}th{border:0;padding:10px 14px 12px;font-size:13px;letter-spacing:.01em}th button{color:var(--sub)}tbody tr{background:var(--bg);filter:drop-shadow(0 3px 9px #1428440b)}td{background:var(--bg);border-top:1px solid var(--line);border-bottom:1px solid var(--line);padding:22px 14px}td:first-child{border-left:1px solid var(--line);border-radius:16px 0 0 16px;padding-left:22px}td:last-child{border-right:1px solid var(--line);border-radius:0 16px 16px 0;padding-right:18px}td a{font-size:20px;line-height:1.35}td a span{font-size:12px;color:#3569a9;text-decoration:none;background:#eaf2ff;border-radius:20px;padding:4px 9px;margin-top:4px}td small{font-size:13px;line-height:1.6}td b{font-size:24px}.k::before{border-color:#6687b2}.go{border:1px solid #b9cbe0;border-radius:10px;background:#fff;color:#315b91;font-size:13px;font-weight:700;transition:.2s}.go:hover{background:#315b91;color:white;border-color:#315b91}.go.skip{border-color:var(--line);color:var(--sub);background:transparent}.go[aria-pressed=true]{background:#dff3e7;color:#176b48;border-color:#a5d9bc}tr.done td{background:var(--soft)}tr.done td:first-child,tr.done td:last-child{box-shadow:none}
+footer{background:#17283f;color:#d4e0ee;border-radius:24px 24px 0 0;margin-top:65px}footer .in{padding-block:30px 38px}#toast{border-radius:14px;box-shadow:0 12px 35px #0003;padding:9px 10px 9px 18px}
+@media(max-width:860px){.top{padding-top:38px}.bar{gap:10px}.tabs{gap:5px}.tabs button{padding:9px 12px}.stack{border-spacing:0}.stack tr{background:var(--bg);border:1px solid var(--line);border-radius:18px;padding:20px;margin-bottom:12px;box-shadow:0 5px 16px #1428440b;gap:14px}.stack td,.stack td:first-child,.stack td:last-child{background:transparent;border:0;border-radius:0;padding:0;filter:none}.stack td:first-child{padding-left:0}.stack td:last-child{padding-right:0}.stack tr.done{background:var(--soft);margin-inline:0;padding:20px!important}.act{gap:8px}.go{min-height:44px}.score{margin-top:22px}}
+@media(max-width:430px){h1{font-size:42px}.tabs{justify-content:space-between;width:100%}.tabs button{font-size:13px;padding:9px 6px}.tabs sup{font-size:10px}.stack tr{padding:16px}.stack tr.done{padding:16px!important}td a{font-size:19px}#next{width:100%}}
+
+/* Deadline overview cards replace the original music-staff visualization */
+.score{overflow-x:auto;margin-top:30px;padding:6px 0 15px;scrollbar-width:thin}
+#score{display:flex;gap:14px;min-width:max-content;padding:4px 2px 10px}
+#score button.date-card{display:flex;flex:0 0 205px;min-height:174px;flex-direction:column;align-items:stretch;text-align:left;justify-content:space-between;padding:18px 19px;border:1px solid #cddbed;border-radius:20px;background:#ffffffd9;color:#243b5b;box-shadow:0 5px 16px #36598712;cursor:pointer;transition:transform .2s,border-color .2s,box-shadow .2s}
+#score button.date-card:hover{transform:translateY(-3px);border-color:#799fcf;box-shadow:0 12px 25px #36598720}
+#score button.date-card[aria-pressed=true]{background:#315b91;color:#fff;border-color:#315b91;box-shadow:0 10px 24px #315b9138}
+.date-top{display:flex;justify-content:space-between;font-size:12px;font-weight:700;letter-spacing:.04em;opacity:.7;padding:0!important;background:none!important;color:inherit!important}
+.date-arrow{font-size:17px}.date-main{font-size:25px!important;font-weight:800!important;letter-spacing:-.05em;padding:0!important;white-space:nowrap}.date-main small{font-size:13px;font-weight:600;letter-spacing:0;opacity:.65}
+.date-count{font-size:13px!important;padding:0!important;display:flex;align-items:baseline;gap:3px;font-weight:500!important}.date-count strong{font-size:21px}.date-count small{margin-left:auto;opacity:.7;font-size:12px}
+.date-track{display:block!important;width:100%;height:6px;border-radius:99px;background:#b4c8e344!important;padding:0!important;overflow:hidden}.date-track>span{display:block!important;height:100%;background:#65bba0!important;border-radius:99px;padding:0!important}
+@media(max-width:600px){#score button.date-card{flex-basis:180px;min-height:158px;padding:16px}.date-main{font-size:22px!important}}
+
+/* Alternate header: compact editorial timeline */
+header{background:linear-gradient(115deg,#f1f5ff,#e9f4f3);border-bottom:1px solid #dbe6f1}
+header:before{content:'◌';font-size:330px;right:7%;top:-125px;opacity:.06}
+.top{padding-top:44px}.score{margin-top:28px;padding:20px 0 10px;overflow-x:auto}
+#score{display:flex;align-items:stretch;gap:0;min-width:max-content;padding:15px 0 16px;position:relative}
+#score:before{content:'';position:absolute;left:36px;right:36px;top:26px;height:2px;background:#afc3dc}
+#score button.timeline-day{display:flex;flex:0 0 154px;min-height:110px;flex-direction:column;align-items:center;justify-content:flex-start;text-align:center;gap:9px;padding:0 10px;border:0;background:transparent;color:#27466a;box-shadow:none;transform:none;position:relative;cursor:pointer}
+#score button.timeline-day:hover{background:transparent;transform:none}
+.tl-dot{display:block!important;width:23px;height:23px;border:5px solid #dce9fa;border-radius:50%;background:#5178ad!important;box-shadow:0 0 0 2px #91add0;padding:0!important;z-index:1}
+.tl-date{padding:0!important;font-size:23px!important;font-weight:800!important;letter-spacing:-.035em;white-space:nowrap}.tl-date small{font-size:14px;font-weight:600;opacity:.7}
+.tl-count{padding:4px 12px!important;border-radius:20px;background:#fff!important;font-size:13px!important;font-weight:700!important;color:#3e648f;box-shadow:0 2px 8px #27466a12;white-space:nowrap}.tl-count small{font-size:11px;font-weight:500;opacity:.65;margin-left:5px}
+#score button.timeline-day[aria-pressed=true] .tl-dot{background:#fff!important;border-color:#315b91;box-shadow:0 0 0 3px #8aaad4}
+#score button.timeline-day[aria-pressed=true] .tl-date{color:#1c4c87}
+#score button.timeline-day[aria-pressed=true] .tl-count{background:#315b91!important;color:white}
+@media(max-width:600px){#score button.timeline-day{flex-basis:125px}.tl-date{font-size:20px!important}.top{padding-top:35px}}
+
+/* Unified coral deadline accent across timeline and footer */
+:root{--urgent:#df665e;--urgent-deep:#b94641}
+#score button.timeline-day{min-height:140px}
+#score button.timeline-day.nearest .tl-dot{background:var(--urgent)!important;border-color:#ffe1dd;box-shadow:0 0 0 3px var(--urgent)}
+#score button.timeline-day.nearest .tl-date{color:var(--urgent-deep)}
+#score button.timeline-day.nearest .tl-count{background:#fff0ee!important;color:var(--urgent-deep)}
+#score button.timeline-day.nearest[aria-pressed=true] .tl-count{background:var(--urgent)!important;color:white}
+#score button.timeline-day.nearest[aria-pressed=true] .tl-dot{border-color:#fff;box-shadow:0 0 0 3px var(--urgent)}
+.tl-badge{padding:3px 9px!important;border-radius:20px;font-size:11px!important;font-weight:800!important;white-space:nowrap;color:var(--urgent-deep);background:transparent!important}
+#score button.timeline-day.nearest .tl-badge{background:#ffe6e2!important;color:var(--urgent-deep)}
+#score button.timeline-day:not(.nearest) .tl-badge{color:var(--urgent-deep)}
+footer{background:var(--urgent-deep);color:#fff3f0}footer a{color:inherit!important;text-decoration:underline;text-underline-offset:3px}
+
+/* Matching the nearest timeline deadline with school rows */
+:root{--nearest-bg:#fff0ee;--nearest-border:#edb0aa}
+tr.nearest-row td{background:var(--nearest-bg);border-top-color:var(--nearest-border);border-bottom-color:var(--nearest-border)}
+tr.nearest-row td:first-child{border-left:4px solid var(--urgent);padding-left:19px}
+tr.nearest-row td:last-child{border-right-color:var(--nearest-border)}
+tr.nearest-row td b,tr.nearest-row td a{color:#943e3b}
+tr.nearest-row.done td{background:#f4e7e5}
+@media(max-width:860px){.stack tr.nearest-row{background:var(--nearest-bg);border-color:var(--nearest-border);border-left:4px solid var(--urgent)}.stack tr.nearest-row.done{background:#f4e7e5}.stack tr.nearest-row td,.stack tr.nearest-row td:first-child,.stack tr.nearest-row td:last-child{background:transparent;border:0;padding:0}}
+
+.timeline-switch{display:flex;align-items:center;gap:7px;margin-top:26px;position:relative;z-index:1}
+.timeline-switch button{border:1px solid #bdcee4;border-radius:999px;padding:10px 19px;background:#ffffff9c;color:#385a83;font-weight:750;cursor:pointer;min-height:43px}
+.timeline-switch button[aria-pressed=true]{background:#315b91;color:white;border-color:#315b91;box-shadow:0 4px 14px #315b912a}
+.swipe-hint{font-size:12px;color:#6c7f99;margin-left:12px}.score{margin-top:7px}
+#score button.timeline-day.result-mode.nearest .tl-dot{background:#6680c9!important;border-color:#dce3ff;box-shadow:0 0 0 3px #6680c9}
+#score button.timeline-day.result-mode.nearest .tl-date{color:#405da7}
+#score button.timeline-day.result-mode.nearest .tl-count,#score button.timeline-day.result-mode.nearest .tl-badge{background:#e6eaff!important;color:#405da7}
+@media(max-width:600px){.timeline-switch{flex-wrap:wrap}.timeline-switch button{padding:9px 14px}.swipe-hint{width:100%;margin:0 0 0 4px}}
+
+/* 선택한 날짜 글자가 파란 칸에 가려지지 않게 보정 */
+#score button.timeline-day[aria-pressed=true] .tl-date,#score button.timeline-day[aria-pressed=true] .tl-date small{background:none}
+#score button.timeline-day[aria-pressed=true] .tl-dot{border-radius:50%}
+#score button.timeline-day[aria-pressed=true] .tl-count{border-radius:20px}
+/* 어두운 화면에서 글자가 읽히도록 보정 */
+:root[data-theme=dark]{--nearest-bg:#3a2427;--nearest-border:#7d4a48}
+:root[data-theme=dark] tr.nearest-row td b,:root[data-theme=dark] tr.nearest-row td a{color:#ffb3ab}
+:root[data-theme=dark] tr.nearest-row.done td{background:#33302f}
+:root[data-theme=dark] .go{background:#1b2940;color:#b9d2f5;border-color:#46597a}
+:root[data-theme=dark] .go.skip{background:transparent;color:var(--sub)}
+:root[data-theme=dark] .go[aria-pressed=true]{background:#1f4a39;color:#b5ecd0;border-color:#357a5d}
+@media(max-width:860px){:root[data-theme=dark] .stack tr.nearest-row.done{background:#33302f}:root[data-theme=dark] .stack tr.nearest-row.done td{background:transparent}}
+footer .mv{margin-top:12px}#move{border:0;background:none;padding:0;min-height:44px;font-weight:700;text-decoration:underline;text-underline-offset:3px;cursor:pointer}#link{width:100%;background:none;border-color:currentColor}#link[hidden]{display:none}#link{background:transparent;color:inherit}
 </style></head><body>
 <header><div class="in"><div class="top"><div><h1>음악 교사 <br>채용공고</h1><p id="sum">공고를 불러오는 중입니다.</p></div><p id="next"></p></div>
-<div class="score"><div id="score" role="group" aria-label="마감일별 공고"></div></div><p class="how" id="how"></p></div></header>
+<div class="timeline-switch" role="group" aria-label="타임라인 종류"><button type="button" id="mode-deadline" aria-pressed="true">지원 마감</button><button type="button" id="mode-result" aria-pressed="false">합격자 발표 →</button><span class="swipe-hint">← 끝에서 왼쪽으로 밀면 합격자 발표 · 처음에서 오른쪽으로 밀면 지원 마감</span></div><div class="score"><div id="score" role="group" aria-label="마감일별 공고"></div></div><p class="how" id="how"></p></div></header>
 <main class="in">
 <div class="bar"><div class="tabs" id="tabs"></div>
 <select id="kind" aria-label="직무"><option value="">직무 전체</option><option>기간제</option><option>시간강사</option></select>
@@ -73,7 +165,7 @@ footer{background:var(--field);color:var(--on);font-size:14px;margin-top:56px}fo
 <div id="toast" role="status" hidden><span></span><button id="undo">되돌리기</button></div>
 <script>{
 const $=i=>document.getElementById(i),esc=s=>String(s??'').replace(/[&<>"']/g,c=>'&#'+c.charCodeAt()+';');
-let items=[],marks={},applied={},skipped={},updated='',db=null,ready=false,readyA=false,err='',tab='open',sort='km',timer,last,day1='',busy=new Set;
+let items=[],marks={},applied={},skipped={},updated='',db=null,ready=false,readyA=false,err='',tab='open',sort='km',timer,last,day1='',timelineMode='deadline',busy=new Set;
 const pad=n=>String(n).padStart(2,'0'),now=()=>{const d=new Date(Date.now()+9*36e5);return d.toISOString().slice(0,16).replace('T',' ')};
 const day=s=>Date.UTC(+s.slice(0,4),s.slice(5,7)-1,+s.slice(8,10))/864e5;
 const left=s=>day(s)-day(now());
@@ -85,17 +177,17 @@ const H={km:'소재지',deadline:'지원 마감',finalResult:'합격자 발표'}
 const T={open:['진행 중',x=>open(x)&&!skipped[x.id]],todo:['미지원',x=>open(x)&&!marks[x.id]],done:['지원 완료',x=>!!applied[x.id]],skip:['미지원 예정',x=>!!skipped[x.id]]};
 const setMarks=()=>{applied={};skipped={};for(const[id,m]of Object.entries(marks))(m.status==='skip'?skipped:applied)[id]=m};
 function draw(){
- const A=all();
+ const A=all();const nearestDeadline=A.filter(x=>x.deadline&&T.open[1](x)).map(x=>x.deadline.slice(0,10)).sort()[0]||'';
  $('tabs').innerHTML=Object.entries(T).map(([k,[n,f]])=>`<button data-t="${k}" aria-pressed="${k===tab}">${n}${ready?`<sup>${A.filter(f).length}</sup>`:''}</button>`).join('');
  drawScore(A);
  const gus=[...new Set(A.map(x=>x.gu).filter(Boolean))].sort(),g=$('gu').value;
  if($('gu').options.length!==gus.length+1){$('gu').innerHTML='<option value="">구 전체</option>'+gus.map(x=>`<option>${esc(x)}</option>`).join('');$('gu').value=gus.includes(g)?g:''}
  const kd=$('kind').value,gu=$('gu').value,q=$('q').value.trim();
- const R=A.filter(T[tab][1]).filter(x=>(!day1||(x.deadline||'').startsWith(day1))&&(!kd||(x.kind||[]).includes(kd))&&(!gu||x.gu===gu)&&(!q||[x.school,x.gu,x.dong,x.title].join(' ').includes(q)))
+ const R=A.filter(day1&&timelineMode==='result'&&tab==='open'?inResult:T[tab][1]).filter(x=>(!day1||(x[timelineMode==='deadline'?'deadline':'finalResult']||'').startsWith(day1))&&(!kd||(x.kind||[]).includes(kd))&&(!gu||x.gu===gu)&&(!q||[x.school,x.gu,x.dong,x.title].join(' ').includes(q)))
   .sort((a,b)=>(sort==='km'?(a.km??999)-(b.km??999):(a[sort]||'9').localeCompare(b[sort]||'9'))||(a.deadline||'9').localeCompare(b.deadline||'9'));
  $('sort').value=sort;for(const[s,n]of Object.entries(H))$('s-'+s).textContent=n+(s===sort?' ↑':'');
  $('rows').innerHTML=R.map(x=>{const d=!!applied[x.id],n=x.deadline?left(x.deadline):null,o=open(x);
-  return `<tr class="${d?'done':''}"><td><a href="${/^https:\/\/work\.sen\.go\.kr\//.test(x.url)?esc(x.url):'#'}" target="_blank" rel="noopener">${esc(x.school)}<span>공고 보기 ↗</span></a><small>${esc(x.title)}</small></td>
+  return `<tr class="${d?'done ':''}${nearestDeadline&&x.deadline?.startsWith(nearestDeadline)?'nearest-row':''}"><td><a href="${/^https:\/\/work\.sen\.go\.kr\//.test(x.url)?esc(x.url):'#'}" target="_blank" rel="noopener">${esc(x.school)}<span>공고 보기 ↗</span></a><small>${esc(x.title)}</small></td>
 <td data-l="직무">${(x.kind||[]).map(k=>`<span class="k ${k==='시간강사'?'h':''}">${esc(k)}</span>`).join('')||'원문 확인'}</td>
 <td data-l="소재지"><span class="pl">${esc(x.gu)||'원문 확인'}${x.dong?' '+esc(x.dong):''}</span>${x.km!=null?`<small>약 ${esc(x.km)}km</small>`:''}</td>
 <td data-l="지원 마감">${x.deadline?`${big(x.deadline)}<small class="${o&&n<=2?'hot':''}">${!o?'마감됨':n===0?'오늘 마감':n+'일 남음'}</small>`:'원문 확인'}</td>
@@ -106,13 +198,18 @@ function draw(){
   const N=A.filter(T.todo[1]).filter(x=>x.deadline).sort((a,b)=>a.deadline.localeCompare(b.deadline))[0];
   $('next').innerHTML=N&&readyA?`다음 마감<b>${esc(N.school)}</b>${esc(fmt(N.deadline))}`:''}
 }
+/* 발표 타임라인: 접수가 끝났어도 지원한 공고는 발표일까지 보여준다 */
+const inResult=x=>!skipped[x.id]&&(open(x)||!!applied[x.id]);
 function drawScore(A){
- const m={};for(const x of A)if(x.deadline&&T.open[1](x))(m[x.deadline.slice(0,10)]??=[]).push(x);
- if(day1&&!m[day1])day1='';
- const f=document.activeElement?.dataset?.d;
- $('score').innerHTML=Object.keys(m).sort().map(d=>`<button style="flex-basis:${Math.max(58,Math.ceil(m[d].length/5)*27+14)}px" data-d="${esc(d)}" aria-pressed="${d===day1}" aria-label="${esc(fmt(d))} 마감 ${m[d].length}건"><div class="st">${m[d].sort((a,b)=>!!applied[b.id]-!!applied[a.id]).map(x=>`<i class="${applied[x.id]?'d':''}"></i>`).join('')}</div><span>${+d.slice(5,7)}.${+d.slice(8,10)}</span></button>`).join('');
+ const resultMode=timelineMode==='result',key=resultMode?'finalResult':'deadline',m={};
+ for(const x of A)if(x[key]&&(resultMode?inResult(x)&&left(x[key])>=0:T.open[1](x)))(m[x[key].slice(0,10)]??=[]).push(x);
+ if(day1&&!m[day1])day1='';const f=document.activeElement?.dataset?.d,nearest=Object.keys(m).sort()[0];
+ $('mode-deadline').setAttribute('aria-pressed',String(!resultMode));$('mode-result').setAttribute('aria-pressed',String(resultMode));
+ $('score').setAttribute('aria-label',resultMode?'합격자 발표일별 공고':'마감일별 공고');
+ $('score').innerHTML=Object.keys(m).sort().map(d=>{const list=m[d],done=list.filter(x=>applied[x.id]).length;
+ return `<button class="timeline-day ${d===nearest?'nearest':''} ${resultMode?'result-mode':''}" data-d="${esc(d)}" aria-pressed="${d===day1}" aria-label="${esc(fmt(d))} ${resultMode?'합격자 발표':'지원 마감'} ${list.length}건"><span class="tl-dot"></span><span class="tl-date">${+d.slice(5,7)}.${+d.slice(8,10)} <small>${'일월화수목금토'[new Date(day(d)*864e5).getUTCDay()]}</small></span><span class="tl-count">${list.length}건 <small>${resultMode?'발표 예정':'완료 '+done}</small></span><span class="tl-badge">${resultMode?(d===nearest?'● 가장 빠른 발표':'&nbsp;'):(d===nearest?'● 가장 가까운 마감':left(d)<=3?'마감 임박':'&nbsp;')}</span></button>`}).join('');
  if(f)$('score').querySelector(`[data-d="${f}"]`)?.focus({preventScroll:true});
- $('how').textContent=!ready||!Object.keys(m).length?'':day1?`${fmt(day1)} 마감 공고만 보는 중입니다. 날짜를 다시 누르면 전체가 보입니다.`:'음표 하나가 그날 마감하는 공고 하나이고, 지원한 곳은 빈 음표로 바뀝니다. 날짜를 누르면 그날 공고만 보입니다.'
+ $('how').textContent=!ready?'':day1?`${fmt(day1)} ${resultMode?'합격자 발표':'지원 마감'} 공고만 보는 중입니다. 날짜를 다시 누르면 전체가 보입니다.`:resultMode?'합격자 발표 예정일 타임라인입니다. 날짜를 누르면 해당 날짜에 최종 합격자 발표가 예정된 공고만 표시됩니다. 발표일 미기재 공고는 제외됩니다.':'지원 마감 타임라인입니다. 날짜를 선택하면 해당 날짜의 공고만 표시됩니다.';
 }
 async function mark(id,next,snap){
  if(busy.has(id)||!db)return;const x=all().find(x=>x.id===id)||snap,prev=marks[id]?(marks[id].status==='skip'?'skip':'done'):'';if(!x)return;
@@ -126,6 +223,14 @@ async function mark(id,next,snap){
 }
 function toast(t,u){last=u;const e=$('toast');e.firstElementChild.textContent=t;$('undo').hidden=!u;e.hidden=false;clearTimeout(timer);timer=setTimeout(()=>e.hidden=true,6000)}
 $('undo').onclick=()=>{$('toast').hidden=true;last&&mark(last.id,last.prev,last.x)};
+const switchTimeline=mode=>{if(timelineMode===mode)return;timelineMode=mode;day1='';$('score').parentElement.scrollLeft=0;draw()};
+$('mode-deadline').onclick=()=>switchTimeline('deadline');
+$('mode-result').onclick=()=>switchTimeline('result');
+/* 날짜가 많으면 밀기는 먼저 스크롤로 쓰고, 끝에 닿은 상태에서 밀 때만 타임라인을 바꾼다 */
+let touchStart=null;
+const swipeZone=$('score').parentElement;
+swipeZone.addEventListener('touchstart',e=>{if(e.touches.length===1)touchStart={x:e.touches[0].clientX,y:e.touches[0].clientY,start:swipeZone.scrollLeft<=2,end:swipeZone.scrollLeft+swipeZone.clientWidth>=swipeZone.scrollWidth-2}},{passive:true});
+swipeZone.addEventListener('touchend',e=>{if(!touchStart||!e.changedTouches.length)return;const dx=e.changedTouches[0].clientX-touchStart.x,dy=e.changedTouches[0].clientY-touchStart.y,edge=dx<0?touchStart.end:touchStart.start;touchStart=null;if(!edge)return;if(Math.abs(dx)>90&&Math.abs(dx)>Math.abs(dy)*1.5)switchTimeline(dx<0?'result':'deadline')},{passive:true});
 $('score').onclick=e=>{const b=e.target.closest('[data-d]');if(b){day1=day1===b.dataset.d?'':b.dataset.d;draw()}};
 $('tabs').onclick=e=>{const b=e.target.closest('[data-t]');if(b){tab=b.dataset.t;save();draw()}};
 $('rows').onclick=e=>{const b=e.target.closest('[data-a]');b&&mark(b.dataset.a,b.getAttribute('aria-pressed')==='true'?'':b.dataset.s)};
