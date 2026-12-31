@@ -140,6 +140,16 @@ tr.nearest-row.done td{background:#f4e7e5}
 #score button.timeline-day[aria-pressed=true] .tl-date,#score button.timeline-day[aria-pressed=true] .tl-date small{background:none}
 #score button.timeline-day[aria-pressed=true] .tl-dot{border-radius:50%}
 #score button.timeline-day[aria-pressed=true] .tl-count{border-radius:20px}
+/* 마감 3일 이내: 타임라인과 학교 카드를 같은 살구색으로 */
+:root{--soon-bg:#fff8f0;--soon-border:#f0cfa8;--soon:#e39a4f}
+#score button.timeline-day.soon .tl-dot{background:var(--soon)!important;border-color:#ffecd6;box-shadow:0 0 0 3px var(--soon)}
+#score button.timeline-day.soon .tl-date,#score button.timeline-day.soon .tl-badge{color:#94560f}
+#score button.timeline-day.soon .tl-count{background:#fff1e0!important;color:#94560f}
+tr.soon-row td{background:var(--soon-bg);border-top-color:var(--soon-border);border-bottom-color:var(--soon-border)}
+tr.soon-row td:first-child{border-left:4px solid var(--soon);padding-left:19px}tr.soon-row td:last-child{border-right-color:var(--soon-border)}
+tr.soon-row.done td{background:var(--soft)}
+@media(max-width:860px){.stack tr.soon-row{background:var(--soon-bg);border-color:var(--soon-border);border-left:4px solid var(--soon)}.stack tr.soon-row.done{background:var(--soft)}.stack tr.soon-row td,.stack tr.soon-row td:first-child,.stack tr.soon-row td:last-child{background:transparent;border:0;padding:0}}
+:root[data-theme=dark]{--soon-bg:#33291f;--soon-border:#6e5233}
 /* 어두운 화면에서 글자가 읽히도록 보정 */
 :root[data-theme=dark]{--nearest-bg:#3a2427;--nearest-border:#7d4a48}
 :root[data-theme=dark] tr.nearest-row td b,:root[data-theme=dark] tr.nearest-row td a{color:#ffb3ab}
@@ -187,7 +197,7 @@ function draw(){
   .sort((a,b)=>(sort==='km'?(a.km??999)-(b.km??999):(a[sort]||'9').localeCompare(b[sort]||'9'))||(a.deadline||'9').localeCompare(b.deadline||'9'));
  $('sort').value=sort;for(const[s,n]of Object.entries(H))$('s-'+s).textContent=n+(s===sort?' ↑':'');
  $('rows').innerHTML=R.map(x=>{const d=!!applied[x.id],n=x.deadline?left(x.deadline):null,o=open(x);
-  return `<tr class="${d?'done ':''}${nearestDeadline&&x.deadline?.startsWith(nearestDeadline)?'nearest-row':''}"><td><a href="${/^https:\/\/work\.sen\.go\.kr\//.test(x.url)?esc(x.url):'#'}" target="_blank" rel="noopener">${esc(x.school)}<span>공고 보기 ↗</span></a><small>${esc(x.title)}</small></td>
+  return `<tr class="${d?'done ':''}${nearestDeadline&&x.deadline?.startsWith(nearestDeadline)?'nearest-row':o&&n!=null&&n<=3?'soon-row':''}"><td><a href="${/^https:\/\/work\.sen\.go\.kr\//.test(x.url)?esc(x.url):'#'}" target="_blank" rel="noopener">${esc(x.school)}<span>공고 보기 ↗</span></a><small>${esc(x.title)}</small></td>
 <td data-l="직무">${(x.kind||[]).map(k=>`<span class="k ${k==='시간강사'?'h':''}">${esc(k)}</span>`).join('')||'원문 확인'}</td>
 <td data-l="소재지"><span class="pl">${esc(x.gu)||'원문 확인'}${x.dong?' '+esc(x.dong):''}</span>${x.km!=null?`<small>약 ${esc(x.km)}km</small>`:''}</td>
 <td data-l="지원 마감">${x.deadline?`${big(x.deadline)}<small class="${o&&n<=2?'hot':''}">${!o?'마감됨':n===0?'오늘 마감':n+'일 남음'}</small>`:'원문 확인'}</td>
@@ -207,7 +217,7 @@ function drawScore(A){
  $('mode-deadline').setAttribute('aria-pressed',String(!resultMode));$('mode-result').setAttribute('aria-pressed',String(resultMode));
  $('score').setAttribute('aria-label',resultMode?'합격자 발표일별 공고':'마감일별 공고');
  $('score').innerHTML=Object.keys(m).sort().map(d=>{const list=m[d],done=list.filter(x=>applied[x.id]).length;
- return `<button class="timeline-day ${d===nearest?'nearest':''} ${resultMode?'result-mode':''}" data-d="${esc(d)}" aria-pressed="${d===day1}" aria-label="${esc(fmt(d))} ${resultMode?'합격자 발표':'지원 마감'} ${list.length}건"><span class="tl-dot"></span><span class="tl-date">${+d.slice(5,7)}.${+d.slice(8,10)} <small>${'일월화수목금토'[new Date(day(d)*864e5).getUTCDay()]}</small></span><span class="tl-count">${list.length}건 <small>${resultMode?'발표 예정':'완료 '+done}</small></span><span class="tl-badge">${resultMode?(d===nearest?'● 가장 빠른 발표':'&nbsp;'):(d===nearest?'● 가장 가까운 마감':left(d)<=3?'마감 임박':'&nbsp;')}</span></button>`}).join('');
+ return `<button class="timeline-day ${d===nearest?'nearest':!resultMode&&left(d)<=3?'soon':''} ${resultMode?'result-mode':''}" data-d="${esc(d)}" aria-pressed="${d===day1}" aria-label="${esc(fmt(d))} ${resultMode?'합격자 발표':'지원 마감'} ${list.length}건"><span class="tl-dot"></span><span class="tl-date">${+d.slice(5,7)}.${+d.slice(8,10)} <small>${'일월화수목금토'[new Date(day(d)*864e5).getUTCDay()]}</small></span><span class="tl-count">${list.length}건 <small>${resultMode?'발표 예정':'완료 '+done}</small></span><span class="tl-badge">${resultMode?(d===nearest?'● 가장 빠른 발표':'&nbsp;'):(d===nearest?'● 가장 가까운 마감':left(d)<=3?'마감 임박':'&nbsp;')}</span></button>`}).join('');
  if(f)$('score').querySelector(`[data-d="${f}"]`)?.focus({preventScroll:true});
  $('how').textContent=!ready?'':day1?`${fmt(day1)} ${resultMode?'합격자 발표':'지원 마감'} 공고만 보는 중입니다. 날짜를 다시 누르면 전체가 보입니다.`:resultMode?'합격자 발표 예정일 타임라인입니다. 날짜를 누르면 해당 날짜에 최종 합격자 발표가 예정된 공고만 표시됩니다. 발표일 미기재 공고는 제외됩니다.':'지원 마감 타임라인입니다. 날짜를 선택하면 해당 날짜의 공고만 표시됩니다.';
 }
